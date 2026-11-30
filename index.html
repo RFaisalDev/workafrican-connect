@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WorkAfrican Connect helps people discover jobs, internships, training and other opportunities across Africa.">
+  <title>WorkAfrican Connect — Find your next opportunity</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="WorkAfrican Connect home"><span class="brand-mark">W</span><span>WorkAfrican <b>Connect</b></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#opportunities">Opportunities</a>
+      <a href="#how-it-works">How it works</a>
+      <button class="button button-outline" id="signInButton" type="button">Sign in</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">OPPORTUNITY WITHOUT BORDERS</p>
+        <h1>Your next opportunity<br><span>starts here.</span></h1>
+        <p class="hero-copy">Discover jobs, internships, scholarships and skills programmes from one simple place. Find opportunities. Take your next step.</p>
+        <a class="button button-primary" href="#opportunities">Explore opportunities <span aria-hidden="true">→</span></a>
+        <div class="hero-proof"><span class="proof-dot"></span> A growing hub for African talent</div>
+      </div>
+      <div class="hero-card" aria-label="Opportunity categories">
+        <div class="card-top"><span class="live-dot"></span> OPPORTUNITY BOARD <span class="card-menu">•••</span></div>
+        <div class="opportunity-preview">
+          <span class="preview-icon purple">✦</span><div><b>Graduate Trainee</b><small>Early career · Full-time</small></div><span class="preview-arrow">↗</span>
+        </div>
+        <div class="opportunity-preview">
+          <span class="preview-icon green">⌘</span><div><b>Tech Internship</b><small>Internship · Remote</small></div><span class="preview-arrow">↗</span>
+        </div>
+        <div class="opportunity-preview">
+          <span class="preview-icon orange">◎</span><div><b>Skills Programme</b><small>Training · Applications open</small></div><span class="preview-arrow">↗</span>
+        </div>
+        <div class="card-foot"><span>Discover. Prepare. Apply.</span><span>WAC / 001</span></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Platform focus">
+      <div><b>01</b><span>Discover opportunities</span></div>
+      <div><b>02</b><span>Prepare your application</span></div>
+      <div><b>03</b><span>Move forward with confidence</span></div>
+    </section>
+
+    <section class="section" id="opportunities">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE OPPORTUNITY BOARD</p><h2>Find what moves you forward.</h2></div>
+        <p>Explore sample listings in this prototype. Always confirm details on the official provider's website before applying.</p>
+      </div>
+      <div class="filters">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search roles, skills or keywords" aria-label="Search opportunities"></label>
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="all">All categories</option><option value="Job">Jobs</option><option value="Internship">Internships</option><option value="Scholarship">Scholarships</option><option value="Training">Training</option>
+        </select>
+      </div>
+      <div class="listing-grid" id="listingGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>No matching opportunities. Try another search or category.</p>
+      <p class="prototype-note">Prototype notice: Listings shown here are demonstration content, not verified live vacancies.</p>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <p class="eyebrow">SIMPLE BY DESIGN</p><h2>One clear path to your next step.</h2>
+      <div class="steps">
+        <article><span>01</span><h3>Explore</h3><p>Search opportunities by type and keywords.</p></article>
+        <article><span>02</span><h3>Review</h3><p>Read the requirements and check the official source.</p></article>
+        <article><span>03</span><h3>Prepare</h3><p>Keep track of opportunities you want to pursue.</p></article>
+      </div>
+    </section>
+    <section class="cta"><div><p class="eyebrow">YOUR FUTURE IS IN MOTION</p><h2>Make your next move count.</h2><p>Start exploring opportunities and build a plan for what comes next.</p></div><a class="button button-light" href="#opportunities">Browse opportunities →</a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">W</span><span>WorkAfrican <b>Connect</b></span></a><span>Connecting African talent to opportunity.</span><span>© <span id="year"></span> WorkAfrican Connect · Prototype</span></footer>
+
+  <dialog id="applyDialog" class="dialog">
+    <form method="dialog" class="dialog-close-row"><button class="icon-button" aria-label="Close" value="cancel">×</button></form>
+    <p class="eyebrow">SAVE AN OPPORTUNITY</p><h2 id="dialogTitle">Opportunity</h2>
+    <p id="dialogDescription" class="dialog-copy"></p>
+    <form id="saveForm">
+      <label>Your name<input name="name" required maxlength="80" placeholder="Enter your name"></label>
+      <label>Email address<input name="email" type="email" required maxlength="120" placeholder="you@example.com"></label>
+      <button class="button button-primary full-width" type="submit">Save to my interest list</button>
+    </form>
+    <p class="small-note">This demo stores your saved interest on this device only. It does not submit an application to an employer.</p>
+  </dialog>
+
+  <dialog id="signInDialog" class="dialog">
+    <form method="dialog" class="dialog-close-row"><button class="icon-button" aria-label="Close" value="cancel">×</button></form>
+    <p class="eyebrow">PROTOTYPE ACCOUNT</p><h2>Welcome to WorkAfrican Connect.</h2>
+    <p class="dialog-copy">Account registration and secure sign-in will be added in a later development phase. You can explore and save sample opportunities in this prototype.</p>
+    <button class="button button-primary full-width" id="continueBrowsing" type="button">Continue exploring</button>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
